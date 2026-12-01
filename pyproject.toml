@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nodecode"
+version = "0.1.0"
+description = "Zero-dependency Python SDK and CLI for the Nodecode API (Cyber v1, Decide v1, Image v1)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+  {name = "Foresight Labs", email = "hi@nodecode.ai"},
+]
+keywords = ["nodecode", "cyber", "llm", "security", "ai", "sdk", "openai-compatible"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://nodecode.ai/"
+Documentation = "https://nodecode.ai/docs/cyber"
+Repository = "https://github.com/nodecode-ai/nodecode-python"
+Issues = "https://github.com/nodecode-ai/nodecode-python/issues"
+
+[project.scripts]
+nodecode-api = "nodecode.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nodecode = ["py.typed"]
